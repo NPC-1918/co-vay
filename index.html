@@ -276,7 +276,7 @@ $('bNew').onclick=()=>{if(+$('sMode').value===3){netNew();return}botStop();fresh
 // ================= CHƠI ONLINE (db) =================
 let DB=null,ME=null,room=null,unsub=null,myColor=0,appliedN=0,gen=0,rdata=null;
 // >>> Dán cấu hình Firebase của bạn vào đây (xem README.md) <<<
-const FB_CONFIG={apiKey:"",authDomain:"",projectId:"",appId:""};
+const FB_CONFIG={apiKey:"AIzaSyCte2HYRJGzebsCZNG2TXQouR3iI7OC1-A",authDomain:"co-vay-11f64.firebaseapp.com",projectId:"co-vay-11f64",appId:"1:979710024668:web:ae6a9fedeca72ae49c4d19"};
 function authUI(){const need=!window.claude&&!!DB&&!ME;$('nLogin').hidden=!need;$('nGuest').hidden=!need}
 (async()=>{try{
   if(window.claude){const u=await claude.use('user');DB=await claude.use('db');if(u)ME=await u.id()}
